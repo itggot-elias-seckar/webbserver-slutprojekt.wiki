@@ -1,6 +1,6 @@
 # Vad har jag gjort?
-Jag fixade så att man kunde börja chatta med varandra 
+Helt seriöst nästan ingenting :( 
 # Vad var svårt?
-Det var svårt att få chatten att fungera men det löste sig med research och fråga folk runtomkring
+Allt jag vet inte hur man fixar så att man kan chatta, jag har researchat och frågat runt men jag har inte kommit fram till något :(
 # Vad ska jag göra nästa gång?
-Försöka fixa så att det går att chatta i grupper
+Byta hela min ide, jag tänker istället göra en webshop! Jag har gjort det tidigare i webbutvecklingen och jag kan det ganska bra så jag kommer göra det istället och lägga till webbserverprogrammering i det! Jag vet inte ens om man får byta sin ide men jag måste ha ett slutprojekt så jag måste göra det!
